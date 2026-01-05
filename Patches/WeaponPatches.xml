@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!-- <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[@Name="BaseWeapon"]/comps</xpath>
+        <value>
+            <li>
+                <compClass>WeaponDeterioration.Comp_WeaponUsageTracker</compClass>
+            </li>
+        </value>
+    </Operation>
+
+    
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[verbs/li/verbClass='Verb_Shoot' and comps/li/compClass='CompEquippable']/comps</xpath>
+        <value>
+            <li>
+                <compClass>WeaponDeterioration.Comp_WeaponUsageTracker</compClass>
+            </li>
+        </value>
+    </Operation> -->
+</Patch>

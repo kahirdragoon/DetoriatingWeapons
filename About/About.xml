@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>WeaponDeterioration</name>
+    <author>KahirDragoon</author>
+    <packageId>kahirDragoon.weapondeterioration</packageId>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <description>Weapons deteriorate with use.
+    </description>
+    <loadAfter>
+        <li>ludeon.rimworld</li>
+    </loadAfter>
+</ModMetaData>
